@@ -5,7 +5,7 @@
 
 ## 1. Model
 
-<a href="aaa"> 1. Customer.java</a>
+<a href="#aaa"> 1. Customer.java</a>
 ##### 2. CustomerService.java
 
 ## 2. View
@@ -27,7 +27,7 @@
 
 ---
 
-<a anme="aaa">1. Customer.java "aaa"</a>
+<a anme="aaa">1. Customer.java</a>
 회원의 정보를 구성하는 스키마를 클래스로 구현한 것 이다.<br>
 회원의 아이디, 비밀번호, 이름, 성별, Email주소가 문자열 형태로 구성되어있다.
 
