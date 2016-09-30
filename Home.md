@@ -66,5 +66,6 @@ doPost로 회원정보를 전달받으면 입력되지 않은 정보가 있는�
 ####3. <a name="3-1">Home.java</a>
 index.jsp에서 일어나는 request에 대한 작업을 수행하는 servlet 이다.<br>
 전달받은 action 값을 이용해 이동할 페이지를 결정한다
+
 --
 작성자 Email : <pkpkpkooo@naver.com>
